@@ -17,6 +17,8 @@ public class Curso {
     private List<Aluno> alunos = new ArrayList<>();
 
 
+    @ManyToMany
+
 
 
 
