@@ -1,4 +1,4 @@
-package com.exemplo.faculdadeuni;
+package com.exemplo.faculdadeuni.models;
 
 import jakarta.persistence.*;
 

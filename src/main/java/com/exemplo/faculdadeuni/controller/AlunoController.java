@@ -1,0 +1,4 @@
+package com.exemplo.faculdadeuni.controller;
+
+public class AlunoController {
+}

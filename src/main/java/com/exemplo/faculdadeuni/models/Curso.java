@@ -1,4 +1,4 @@
-package com.exemplo.faculdadeuni;
+package com.exemplo.faculdadeuni.models;
 
 import jakarta.persistence.*;
 
@@ -16,11 +16,8 @@ public class Curso {
     @OneToMany(mappedBy = "curso")
     private List<Aluno> alunos = new ArrayList<>();
 
-
-    @ManyToMany
-
-
-
+    @ManyToMany(mappedBy = "cursos")
+    private List<Disciplina> disciplinas = new ArrayList<>();
 
 
     public int getId() {return id;}
